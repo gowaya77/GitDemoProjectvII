@@ -1,0 +1,25 @@
+public class TestII {
+
+
+		public static void main(String[] args) {
+			
+			String hungry = "yes";
+			
+			if (hungry == "yes")
+			 System.out.println("eat somethin....");
+	    else {
+	    System.out.println("Do work....");
+	    System.out.println("Processing task...");
+	    System.out.println("Please wait while the task completes.");
+
+	    int progress = 0;
+	    progress += 50;
+	    System.out.println("Progress: " + progress + "%");
+
+	    progress += 50;
+	    System.out.println("Progress: " + progress + "%");
+
+	    System.out.println("Work completed successfully.");
+	}
+		}
+}
